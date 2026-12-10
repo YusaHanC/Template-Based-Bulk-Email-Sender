@@ -1,0 +1,122 @@
+Toplu Posta Kişisel Kullanım Lisansı, sürüm 1.0
+
+Telif Hakkı (c) 2026 Yuşa Han Çığ (YusaHanC). Tüm hakları saklıdır.
+İletişim ve izin başvurusu: support@yusahancig.com.tr
+
+Bu lisans, "Toplu Posta" yazılımının (kaynak kodu, arayüzü, belgeleri ve
+bunlardan türetilen her şey; kısaca "Yazılım") nasıl kullanılabileceğini
+belirler. Yazılımı indiren, kuran veya kullanan kişi bu koşulları kabul
+etmiş sayılır.
+
+1. Serbest kullanım
+
+   Aşağıdaki koşulların tamamına uyduğun sürece Yazılımı ücretsiz olarak
+   kullanabilir, kaynak kodunu inceleyebilir ve yalnızca kendi kullanımın
+   için değiştirebilirsin:
+
+   a) Kullanım kişisel, hobi, öğrenme veya bireysel amaçlıdır.
+   b) Kullanımın doğrudan ya da dolaylı olarak ticari bir kazanç gütmez.
+   c) Yazılımı veya değiştirdiğin sürümü başkalarına vermezsin.
+
+2. İzne bağlı kullanım
+
+   Aşağıdakiler için Yuşa Han Çığ'dan önceden yazılı izin alınması
+   zorunludur. İzin için support@yusahancig.com.tr adresine yaz:
+
+   a) Ticari kullanım: bir şirket, dernek, kurum veya ticari faaliyet adına
+      gönderim yapmak; müşteriye hizmet vermek; ücret karşılığı çalışmak;
+      reklam, kampanya, satış veya pazarlama amacıyla kullanmak.
+   b) Dağıtım: Yazılımın veya değiştirilmiş bir sürümünün kopyalanıp
+      başkalarıyla paylaşılması, yeniden yayımlanması, satılması,
+      kiralanması, başka bir ürüne eklenmesi veya bir hizmet olarak
+      (sunucuda, internette) başkalarının kullanımına açılması.
+
+   Yazılımı ticari bir faaliyette kullanmak isteyen herkes bunu önceden
+   support@yusahancig.com.tr adresine bildirmek zorundadır. Bildirim
+   yapılmadan ve izin alınmadan yapılan ticari kullanım bu lisansı ihlal
+   eder.
+
+3. Kötüye kullanım yasağı
+
+   Yazılım; spam, alıcının onayı olmayan ticari ileti, oltalama (phishing),
+   dolandırıcılık, taciz veya yürürlükteki mevzuata (örneğin 6563 sayılı
+   Elektronik Ticaretin Düzenlenmesi Hakkında Kanun ve 6698 sayılı Kişisel
+   Verilerin Korunması Kanunu) aykırı herhangi bir amaçla kullanılamaz.
+   Yazılımın kötüye kullanıldığını fark edersen lütfen
+   support@yusahancig.com.tr adresine bildir.
+
+4. GitHub üzerindeki görüntüleme
+
+   Yazılımın kaynak kodu GitHub'da herkese açık olarak yayımlanmıştır.
+   GitHub'ın kullanım koşulları gereği depo GitHub üzerinde görüntülenebilir
+   ve GitHub'ın kendi araçlarıyla "fork" edilebilir. Bu durum, 2. maddedeki
+   ticari kullanım veya dağıtım için izin verildiği anlamına gelmez.
+
+5. Telif bildirimi
+
+   Bu LICENSE dosyası ve kaynak kodundaki telif bildirimleri silinemez veya
+   değiştirilemez. İzinle yapılan her kullanımda proje sahibinin adı
+   (Yuşa Han Çığ, YusaHanC) belirtilmelidir.
+
+6. Sorumluluk reddi
+
+   Yazılım "OLDUĞU GİBİ" sunulur. Çalışacağına, hatasız olacağına veya
+   belirli bir amaca uygun olduğuna dair hiçbir garanti verilmez. Yazılımın
+   kullanımından doğan doğrudan veya dolaylı hiçbir zarardan (gönderilen
+   veya gönderilemeyen mailler, hesap kilitlenmesi, veri kaybı, yasal
+   yaptırımlar dahil) proje sahibi sorumlu tutulamaz. Gönderdiğin
+   maillerden, alıcı listenin hukuka uygunluğundan ve mail sağlayıcının
+   kurallarına uymaktan yalnızca sen sorumlusun.
+
+7. Lisansın sona ermesi
+
+   Bu koşullardan herhangi birine uyulmadığında Yazılımı kullanma hakkı
+   kendiliğinden sona erer.
+
+Bu lisansın Türkçe metni esastır. Aşağıdaki İngilizce metin bilgi amaçlıdır.
+
+-------------------------------------------------------------------------------
+
+Toplu Posta Personal Use License, version 1.0
+
+Copyright (c) 2026 Yuşa Han Çığ (YusaHanC). All rights reserved.
+Contact and permission requests: support@yusahancig.com.tr
+
+1. Free use. You may use the Software free of charge, read its source code
+   and modify it for your own use, as long as the use is personal, hobby,
+   educational or individual, is not intended for direct or indirect
+   commercial gain, and you do not give the Software or your modified
+   version to anyone else.
+
+2. Use that requires permission. Prior written permission from Yuşa Han Çığ
+   is required for (a) commercial use, including sending on behalf of a
+   company, organisation or business activity, serving clients, paid work,
+   advertising, campaigns, sales or marketing; and (b) distribution,
+   including copying, sharing, republishing, selling, renting, bundling the
+   Software or a modified version into another product, or offering it as a
+   hosted service. Anyone who wants to use the Software in a commercial
+   activity must notify support@yusahancig.com.tr in advance.
+
+3. No abuse. The Software must not be used for spam, unsolicited commercial
+   messages, phishing, fraud, harassment or any purpose that breaks
+   applicable law. If you become aware of abuse, please report it to
+   support@yusahancig.com.tr.
+
+4. Viewing on GitHub. The source code is published publicly on GitHub.
+   Under GitHub's Terms of Service the repository can be viewed and forked
+   using GitHub's own features. This does not grant permission for
+   commercial use or distribution under section 2.
+
+5. Copyright notices must not be removed or altered. Any permitted use must
+   credit the author (Yuşa Han Çığ, YusaHanC).
+
+6. The Software is provided "AS IS", without warranty of any kind. The
+   author is not liable for any damages arising from its use. You alone are
+   responsible for the messages you send, the lawfulness of your recipient
+   list and compliance with your mail provider's rules.
+
+7. Your right to use the Software ends automatically if you break any of
+   these terms.
+
+The Turkish text of this license prevails; this English text is provided for
+information only.

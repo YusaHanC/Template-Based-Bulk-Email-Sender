@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+  <title id="t">Toplu Posta</title>
+  <desc id="d">Excel listesindeki adreslere kendi mail hesabından kişiselleştirilmiş toplu mail gönderen yerel uygulama</desc>
+  <defs>
+    <path id="ring-d" d="M 904,196 a 96,96 0 1,1 192,0 a 96,96 0 1,1 -192,0" />
+    <clipPath id="clip-d"><rect width="1280" height="400" rx="20" /></clipPath>
+  </defs>
+  <g clip-path="url(#clip-d)">
+    <rect width="1280" height="400" fill="#0c0f17" />
+    <g fill="none" stroke="#93aef8" stroke-width="3" stroke-linecap="round" opacity="0.9"><path d="M1118,140 q13,-7 26,0 t26,0 t26,0 t26,0 t26,0 t26,0 t26,0 t26,0" /><path d="M1118,168 q13,-7 26,0 t26,0 t26,0 t26,0 t26,0 t26,0 t26,0 t26,0" /><path d="M1118,196 q13,-7 26,0 t26,0 t26,0 t26,0 t26,0 t26,0 t26,0 t26,0" /><path d="M1118,224 q13,-7 26,0 t26,0 t26,0 t26,0 t26,0 t26,0 t26,0 t26,0" /><path d="M1118,252 q13,-7 26,0 t26,0 t26,0 t26,0 t26,0 t26,0 t26,0 t26,0" /></g>
+    <g transform="rotate(-8 1000 196)">
+      <circle cx="1000" cy="196" r="112" fill="#0c0f17" stroke="#93aef8" stroke-width="4" />
+      <circle cx="1000" cy="196" r="80" fill="none" stroke="#93aef8" stroke-width="2" />
+      <text font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" font-weight="700" fill="#93aef8" letter-spacing="3">
+        <textPath href="#ring-d" textLength="590" lengthAdjust="spacing">TOPLU POSTA • YEREL BOT • TOPLU POSTA • YEREL BOT •</textPath>
+      </text>
+      <text x="1000" y="174" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#93aef8">GÖNDERİLDİ</text>
+      <text x="1000" y="210" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="34" font-weight="700" fill="#93aef8">09.12.26</text>
+      <text x="1000" y="238" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="600" fill="#93aef8">500 / 500</text>
+    </g>
+    <g transform="rotate(-7 862 318)">
+      <rect x="770" y="296" width="184" height="42" rx="4" fill="none" stroke="#f47b74" stroke-width="2.5" />
+      <path d="M792,323 l-8,-6 l8,-6 M784,317 h12 a7,7 0 0 1 7,7 v2" fill="none" stroke="#f47b74" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="814" y="324" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="17" font-weight="700" letter-spacing="2.5" fill="#f47b74">GERİ DÖNDÜ</text>
+    </g>
+    <text x="80" y="122" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="700" letter-spacing="3.5" fill="#93aef8">YEREL TOPLU MAİL BOTU</text>
+    <text x="78" y="204" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-2" fill="#e8ebf2">Toplu Posta</text>
+    <text font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#b2b7c3">
+      <tspan x="80" y="252">Excel listendeki adreslere, kendi mail hesabından</tspan>
+      <tspan x="80" y="284">kişiselleştirilmiş HTML mail gönderir. Bilgisayarında çalışır.</tspan>
+    </text>
+  </g>
+</svg>

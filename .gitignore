@@ -1,0 +1,21 @@
+# Kişisel veriler: SMTP şifresi, alıcı listeleri, gönderimler. ASLA yükleme.
+data/
+
+# Kurulum ve derleme çıktıları
+node_modules/
+dist/
+
+# Yerel araç dosyaları
+.impeccable/
+.playwright-mcp/
+.claude/
+PRODUCT.md
+
+# Günlükler ve sistem dosyaları
+*.log
+*.eml
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
